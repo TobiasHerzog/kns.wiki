@@ -130,6 +130,28 @@ Server → Client: SYN + ACK
 Client → Server: ACK
 
 ## 7. **Erklären Sie das UDP (Eigenschaften, Anwendungen, UDP-Header).**
+
+#### Antwort:
+
+### Eigenschaften:
+- **User Datagram Protocol**
+- **Verbindungslos**
+- **Schnell**, aber **nicht zuverlässig** (keine Bestätigung, keine Wiederholung)
+- Keine Garantie für Reihenfolge oder Empfang
+
+### Anwendungen:
+- Echtzeitanwendungen wie:
+  - **VoIP (z. B. Skype)**
+  - **Streaming (Audio/Video)**
+  - **Online-Gaming**
+  - **DNS-Anfragen**
+
+### UDP-Header – wichtige Felder:
+- **Source Port**: Quellport
+- **Destination Port**: Zielport
+- **Length**: Länge des UDP-Pakets
+- **Checksum**: Prüfsumme zur Fehlererkennung (optional)
+
 ## 8. **Erklären Sie das IP Version 4 (Ziele, Funktionen, IP-Header).**
 ## 9. **Erklären Sie die Segmentierung von großen Daten und die Fragmentierung von Segmenten.**
 ## 10. **Wozu dient das ARP? Was liefert der Befehl arp -a?**  
