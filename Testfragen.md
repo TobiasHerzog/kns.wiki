@@ -3,6 +3,37 @@
 ## Beispiele für Testfragen
 
 1. **Nennen und beschreiben Sie kurz die Layer des OSI 7-Schichtenmodells.**
+
+#### Antwort:
+
+# OSI-7-Schichtenmodell (kurz erklärt)
+
+## 1. Physical Layer / Bitübertragungsschicht
+- Versendet die Daten aus dem layer 2 im richtigen Medium(Beispiele: Hub, Repeater)
+
+## 2. Data Link Layer / Sicherungsschicht
+- Zuständig für die physikalische Adressierung 
+- Geräte die auf dem Layer arbeiten: (Mac-Adressen) Switch, Bridge
+
+## 3. Network Layer / Netzwerkschicht
+- Zuständig für die Adressierung der Datensegmente an die richtigen Netzwerke (IP-Adressen)
+- Geräte die auf dem Layer arbeiten: Router, Layer-3-Switch
+
+## 4. Transport Layer / Transportschicht
+- Zuständig für den Transport der Daten aus den darüber liegenden Layer.
+- Arbeitet mit **Ports**.
+
+## 5. Session Layer / Sitzungsschicht
+- Ist für den Aufbau der Sitzung verantwortlich der während der gesamten Kommunikation bestehen bleibt.
+
+## 6. Presentation Layer / Darstellungsschicht
+- Ist für die Darstellung der Daten zuständig
+- abhängig Betriebssystem und Rechnerarchitektur.
+
+## 7. Application Layer / Anwendungsschicht
+- Hier kommunizieren die Anwendungen miteinander.
+
+
 2. **Erklären Sie die Port-Nummer.**  
    Nennen Sie 3 wichtige well known Ports und deren Aufgabe.
 3. **Wie ist eine IPv4-Adresse aufgebaut und was ist CIDR?**  
