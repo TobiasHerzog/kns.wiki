@@ -62,5 +62,5 @@
 ## 21. **Nennen Sie die 6 Schutzziele der Daten- und Informationssicherheit und erklären Sie diese.**
 ## 22. **Nennen und erklären Sie 5 typische Bedrohungsszenarien.**
 ## 23. **Erklären Sie die symmetrische und asymmetrische Verschlüsselung mit einem Blockschaltbild.Nennen Sie typische Verfahren und die Vor- und Nachteile.**  
-24. **Wie wird eine Digitale Signatur erstellt und überprüft?**
+## 24. **Wie wird eine Digitale Signatur erstellt und überprüft?**
 
