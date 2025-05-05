@@ -93,6 +93,23 @@ um Daten an das richtige Programm weiterzuleiten.
 00:1A:2B:3C:4D:5E
 
 ## 5. **Erklären Sie das TCP (Eigenschaften, TCP-Header).**
+
+#### Antwort:
+
+### Eigenschaften:
+- **Transmission Control Protocol**
+- Verbindungsorientiert (Aufbau über 3-Wege-Handshake)
+- **Zuverlässig** (Bestätigungen, Wiederholungen bei Fehlern)
+- **Reihenfolge wird garantiert**
+- Arbeitet auf **Transportschicht (Layer 4)**
+
+### TCP-Header – wichtige Felder:
+- **Source Port**: Quellport
+- **Destination Port**: Zielport
+- **Sequence Number**: Reihenfolge der Daten
+- **Acknowledgment Number**: Bestätigung empfangener Daten
+- **Flags**: z. B. SYN, ACK, FIN für Verbindungssteuerung
+- **Window Size**: Flusskontrolle
 ## 6. **Erklären Sie den 3-Wege-Handshake bei TCP.**
 ## 7. **Erklären Sie das UDP (Eigenschaften, Anwendungen, UDP-Header).**
 ## 8. **Erklären Sie das IP Version 4 (Ziele, Funktionen, IP-Header).**
