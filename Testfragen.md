@@ -6,7 +6,7 @@
 
 #### Antwort:
 
-# OSI-7-Schichtenmodell (kurz erklärt)
+#### OSI-7-Schichtenmodell (kurz erklärt)
 
 ## 1. Physical Layer / Bitübertragungsschicht
 - Versendet die Daten aus dem layer 2 im richtigen Medium(Beispiele: Hub, Repeater)
