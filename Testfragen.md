@@ -58,8 +58,7 @@ Eine Port-Nummer ist eine numerische Kennung, die verwendet wird, um bestimmte A
 
 ### CIDR (Classless Inter-Domain Routing):
 - CIDR gibt die **Subnetzmaske** in Kurzform an: z. B. `192.168.0.1/24`
-- Die Zahl nach dem `/` gibt an, wie viele **Bits für das Netz** verwendet werden
-- Vorteil: **flexiblere Netzaufteilung** als mit den alten Klassen A–C
+- gibt Netbits an, bietet flexiblere Aufteilung des Ip-Adressraums statt fixe Klassen wie A,B,C
 
 ---
 
