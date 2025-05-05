@@ -43,7 +43,7 @@
 ## 8. **Erklären Sie das IP Version 4 (Ziele, Funktionen, IP-Header).**
 ## 9. **Erklären Sie die Segmentierung von großen Daten und die Fragmentierung von Segmenten.**
 ## 10. **Wozu dient das ARP? Was liefert der Befehl arp -a?**  
-##11. **Erklären Sie DNS (Funktion, Ablauf, Request, Response).**
+## 11. **Erklären Sie DNS (Funktion, Ablauf, Request, Response).**
 ## 12. **Erklären Sie DHCP (Funktion, Vorteil, Nachteil, Ablauf).**
 ## 13. **Wie arbeitet ein Switch und welche Arten gibt es?**
 ## 14. **Wie arbeitet ein Router? Zeichnen Sie das Routing-Diagramm.**  
