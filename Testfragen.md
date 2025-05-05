@@ -108,6 +108,9 @@ Eine Port-Nummer ist eine numerische Kennung, die verwendet wird, um bestimmte A
 - **Flags**: z. B. SYN, ACK, FIN für Verbindungssteuerung
 - **Window Size**: Flusskontrolle
 
+![image](https://github.com/user-attachments/assets/89aca36a-c691-48a1-bd97-52a09de21b0b)
+
+
 ## 6. **Erklären Sie den 3-Wege-Handshake bei TCP.**
 
 #### Antwort:
