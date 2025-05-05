@@ -72,7 +72,26 @@ um Daten an das richtige Programm weiterzuleiten.
 | A      | 10.0.0.0 – 10.255.255.255   | `10.0.0.0/8`   |
 | B      | 172.16.0.0 – 172.31.255.255 | `172.16.0.0/12` |
 | C      | 192.168.0.0 – 192.168.255.255 | `192.168.0.0/16` |
+
 ## 4. **Was ist eine MAC-Adresse und wie ist diese aufgebaut? Geben Sie ein Beispiel für eine MAC-Adresse an.**  
+
+#### Antwort:
+
+### Was ist eine MAC-Adresse?
+- **MAC** steht für *Media Access Control*.
+- Sie ist eine **eindeutige Hardware-Adresse** einer Netzwerkkarte.
+- Wird auf der **Data Link Layer (Layer 2)** verwendet.
+- Wird meist vom Hersteller fest vergeben.
+
+### Aufbau:
+- Besteht aus **6 Byte (48 Bit)** → dargestellt in **hexadezimaler Schreibweise**.
+- Format: `XX:XX:XX:XX:XX:XX` oder `XX-XX-XX-XX-XX-XX`
+- Erste 3 Byte: Herstellerkennung (OUI), letzte 3 Byte: Gerätekennung.
+
+### Beispiel:
+
+00:1A:2B:3C:4D:5E
+
 ## 5. **Erklären Sie das TCP (Eigenschaften, TCP-Header).**
 ## 6. **Erklären Sie den 3-Wege-Handshake bei TCP.**
 ## 7. **Erklären Sie das UDP (Eigenschaften, Anwendungen, UDP-Header).**
