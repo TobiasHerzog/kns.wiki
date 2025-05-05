@@ -50,6 +50,28 @@ um Daten an das richtige Programm weiterzuleiten.
 | 25   | SMTP      | Versand von E-Mails              |
 
 ## 3. **Wie ist eine IPv4-Adresse aufgebaut und was ist CIDR?  Nennen Sie die drei privaten IPv4-Adressbereiche.**
+
+#### Antwort:
+
+### Aufbau einer IPv4-Adresse:
+- Besteht aus **4 Oktetten** (8 Bit je Oktett) → insgesamt **32 Bit**
+- Darstellung in **Dezimalform**: z. B. `192.168.0.1`
+- Jedes Oktett hat einen Wert von **0 bis 255**
+
+### CIDR (Classless Inter-Domain Routing):
+- CIDR gibt die **Subnetzmaske** in Kurzform an: z. B. `192.168.0.1/24`
+- Die Zahl nach dem `/` gibt an, wie viele **Bits für das Netz** verwendet werden
+- Vorteil: **flexiblere Netzaufteilung** als mit den alten Klassen A–C
+
+---
+
+### Drei private IPv4-Adressbereiche (nicht öffentlich geroutet):
+
+| Klasse | Bereich              | CIDR         |
+|--------|----------------------|--------------|
+| A      | 10.0.0.0 – 10.255.255.255   | `10.0.0.0/8`   |
+| B      | 172.16.0.0 – 172.31.255.255 | `172.16.0.0/12` |
+| C      | 192.168.0.0 – 192.168.255.255 | `192.168.0.0/16` |
 ## 4. **Was ist eine MAC-Adresse und wie ist diese aufgebaut? Geben Sie ein Beispiel für eine MAC-Adresse an.**  
 ## 5. **Erklären Sie das TCP (Eigenschaften, TCP-Header).**
 ## 6. **Erklären Sie den 3-Wege-Handshake bei TCP.**
