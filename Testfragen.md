@@ -35,6 +35,21 @@
 
 
 ## 2. **Erklären Sie die Port-Nummer. Nennen Sie 3 wichtige well known Ports und deren Aufgabe.**
+
+Eine **Port-Nummer** identifiziert einen Dienst oder eine Anwendung auf einem Gerät im Netzwerk.  
+Sie gehört zur **Transportschicht (Layer 4)** im OSI-Modell und wird bei **TCP** oder **UDP** verwendet,  
+um Daten an das richtige Programm weiterzuleiten.
+
+---
+
+### Drei wichtige Well Known Ports:
+
+| Port | Protokoll | Aufgabe                         |
+|------|-----------|----------------------------------|
+| 80   | HTTP      | Unverschlüsselte Webseiten       |
+| 443  | HTTPS     | Verschlüsselte Webseiten         |
+| 25   | SMTP      | Versand von E-Mails              |
+
 ## 3. **Wie ist eine IPv4-Adresse aufgebaut und was ist CIDR?  Nennen Sie die drei privaten IPv4-Adressbereiche.**
 ## 4. **Was ist eine MAC-Adresse und wie ist diese aufgebaut? Geben Sie ein Beispiel für eine MAC-Adresse an.**  
 ## 5. **Erklären Sie das TCP (Eigenschaften, TCP-Header).**
