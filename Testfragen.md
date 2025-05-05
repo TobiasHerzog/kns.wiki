@@ -35,9 +35,7 @@
 ## 2. **Erklären Sie die Port-Nummer. Nennen Sie 3 wichtige well known Ports und deren Aufgabe.**
 
 #### Antwort:
-Eine **Port-Nummer** identifiziert einen Dienst oder eine Anwendung auf einem Gerät im Netzwerk.  
-Sie gehört zur **Transportschicht (Layer 4)** im OSI-Modell und wird bei **TCP** oder **UDP** verwendet,  
-um Daten an das richtige Programm weiterzuleiten.
+Eine Port-Nummer ist eine numerische Kennung, die verwendet wird, um bestimmte Anwendungen oder Dienste auf einem Gerät innerhalb eines Netzwerks anzusprechen. 2 Byte groß
 
 ---
 
