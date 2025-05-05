@@ -201,6 +201,34 @@ Client → Server: ACK
 4. Empfänger setzt die Fragmente wieder korrekt zusammen
 
 ## 10. **Wozu dient das ARP? Was liefert der Befehl arp -a?**  
+
+#### Antwort:
+
+## Zweck von ARP
+- ARP wird verwendet, um **IP-Adressen in MAC-Adressen** (Hardware-Adressen) aufzulösen.
+- Notwendig, weil Geräte in einem lokalen Netzwerk über MAC-Adressen kommunizieren, aber meist nur die IP-Adresse bekannt ist.
+
+## Beispiel:
+Ein Rechner kennt die IP `192.168.0.1`, braucht aber die dazugehörige **MAC-Adresse**, um Daten im LAN zu senden → ARP fragt diese ab.
+
+---
+
+## Befehl `arp -a`
+- Zeigt den **ARP-Cache** des Rechners an.
+- Liefert eine Liste bekannter **IP-Adressen** und deren zugehöriger **MAC-Adressen**, die kürzlich verwendet wurden.
+
+### Beispielausgabe:
+Interface: 192.168.0.10 --- 0x4
+Internet Address Physical Address Type
+192.168.0.1 00-1a-2b-3c-4d-5e dynamic
+192.168.0.100 00-ff-ee-dd-cc-bb static
+
+markdown
+Kopieren
+Bearbeiten
+
+- **Type:** `dynamic` = durch ARP-Abfrage gelernt, `static` = manuell eingetragen
+
 ## 11. **Erklären Sie DNS (Funktion, Ablauf, Request, Response).**
 ## 12. **Erklären Sie DHCP (Funktion, Vorteil, Nachteil, Ablauf).**
 ## 13. **Wie arbeitet ein Switch und welche Arten gibt es?**
