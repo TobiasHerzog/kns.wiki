@@ -153,6 +153,30 @@ Client → Server: ACK
 - **Checksum**: Prüfsumme zur Fehlererkennung (optional)
 
 ## 8. **Erklären Sie das IP Version 4 (Ziele, Funktionen, IP-Header).**
+
+#### Antwort:
+
+## Ziele
+- Eindeutige **Adressierung** von Geräten im Netzwerk
+- **Datenübertragung** in Form von Paketen
+- **Routing** von Paketen über mehrere Netzwerke
+
+## Funktionen
+- **Verbindungslose** und **unzuverlässige** Kommunikation
+- Verwendet **32-Bit-Adressen** (z. B. 192.168.0.1)
+- Unterstützt **Fragmentierung** und Weiterleitung
+
+## IPv4-Header (Kurzfassung)
+
+| Feld             | Beschreibung                          |
+|------------------|----------------------------------------|
+| Version          | IP-Version (4)                         |
+| Header Length    | Länge des Headers                      |
+| TTL              | Lebensdauer des Pakets                 |
+| Protocol         | Nächstes Protokoll (z. B. TCP, UDP)    |
+| Source Address   | Absender-IP                            |
+| Destination Addr | Empfänger-IP                           |
+
 ## 9. **Erklären Sie die Segmentierung von großen Daten und die Fragmentierung von Segmenten.**
 ## 10. **Wozu dient das ARP? Was liefert der Befehl arp -a?**  
 ## 11. **Erklären Sie DNS (Funktion, Ablauf, Request, Response).**
