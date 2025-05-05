@@ -178,6 +178,28 @@ Client → Server: ACK
 | Destination Addr | Empfänger-IP                           |
 
 ## 9. **Erklären Sie die Segmentierung von großen Daten und die Fragmentierung von Segmenten.**
+
+#### Antwort:
+
+## Segmentierung (durch Transportlayer)
+- Große Daten (z. B. von einer Anwendung) werden vom **Transportlayer** (z. B. TCP) in **Segmente** unterteilt.
+- Grund: Netzwerke können nur Daten mit begrenzter Größe transportieren.
+- Jedes Segment enthält:
+  - Teil des ursprünglichen Datenstroms
+  - Header mit Steuerinformationen (z. B. Portnummern, Sequenznummern)
+
+## Fragmentierung (durch Netzwerk-Layer / IP)
+- Falls ein Segment **größer als die maximale Paketgröße (MTU)** eines Netzwerks ist, wird es im **Netzwerk-Layer (IP)** weiter in **Fragmente** aufgeteilt.
+- Jedes Fragment erhält:
+  - Einen eigenen **IP-Header**
+  - **Fragment-Offset**, um später die richtige Reihenfolge wiederherzustellen
+
+## Beispielablauf:
+1. Anwendung → große Datei
+2. Transportlayer → Segmentierung in TCP-Segmente
+3. Netzwerk-Layer → Fragmentierung in IP-Pakete (falls nötig)
+4. Empfänger setzt die Fragmente wieder korrekt zusammen
+
 ## 10. **Wozu dient das ARP? Was liefert der Befehl arp -a?**  
 ## 11. **Erklären Sie DNS (Funktion, Ablauf, Request, Response).**
 ## 12. **Erklären Sie DHCP (Funktion, Vorteil, Nachteil, Ablauf).**
