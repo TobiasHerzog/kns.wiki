@@ -110,7 +110,25 @@ um Daten an das richtige Programm weiterzuleiten.
 - **Acknowledgment Number**: Bestätigung empfangener Daten
 - **Flags**: z. B. SYN, ACK, FIN für Verbindungssteuerung
 - **Window Size**: Flusskontrolle
+
 ## 6. **Erklären Sie den 3-Wege-Handshake bei TCP.**
+
+#### Antwort:
+
+Der 3-Wege-Handshake baut eine **verbindungsorientierte TCP-Verbindung** auf:
+
+1. **SYN** → Der Client sendet ein Paket mit dem **SYN-Flag** an den Server, um die Verbindung zu starten.
+2. **SYN-ACK** → Der Server antwortet mit einem Paket, das **SYN- und ACK-Flags** gesetzt hat.
+3. **ACK** → Der Client bestätigt den Empfang mit einem Paket, das das **ACK-Flag** gesetzt hat.
+
+→ Danach ist die Verbindung **aufgebaut** und der **Datenfluss kann beginnen**.
+
+### Grafik (vereinfacht):
+
+Client → Server: SYN
+Server → Client: SYN + ACK
+Client → Server: ACK
+
 ## 7. **Erklären Sie das UDP (Eigenschaften, Anwendungen, UDP-Header).**
 ## 8. **Erklären Sie das IP Version 4 (Ziele, Funktionen, IP-Header).**
 ## 9. **Erklären Sie die Segmentierung von großen Daten und die Fragmentierung von Segmenten.**
